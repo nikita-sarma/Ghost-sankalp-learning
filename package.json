@@ -1,0 +1,56 @@
+{
+  "name": "sankalp-clone",
+  "description": "Ghost theme clone of the Sankalp Learning NGO website",
+  "version": "1.0.0",
+  "engines": {
+    "ghost": ">=5.0.0"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "Niki",
+    "email": "nikita@tech4goodcommunity.com"
+  },
+  "keywords": ["ghost-theme"],
+  "config": {
+    "posts_per_page": 9,
+    "image_sizes": {
+      "xs": { "width": 300 },
+      "s": { "width": 600 },
+      "m": { "width": 1000 },
+      "l": { "width": 1600 },
+      "xl": { "width": 2000 }
+    },
+    "card_assets": true,
+    "custom": {
+      "about_stat1_number": { "type": "text", "default": "6,00,000+" },
+      "about_stat1_label": { "type": "text", "default": "Students Impacted" },
+      "about_stat2_number": { "type": "text", "default": "31" },
+      "about_stat2_label": { "type": "text", "default": "Districts Reached" },
+      "about_stat3_number": { "type": "text", "default": "300+" },
+      "about_stat3_label": { "type": "text", "default": "Top 10 Rankers" },
+      "about_stat4_number": { "type": "text", "default": "1st" },
+      "about_stat4_label": { "type": "text", "default": "State Rank SSLC" },
+      "about_card_established": { "type": "text", "default": "Est. 2021 · Karnataka, India" },
+      "about_card_tagline": { "type": "text", "default": "EMPOWERING EVERY STUDENT TO SUCCEED" },
+      "about_impact_number": { "type": "text", "default": "5+" },
+      "about_impact_label": { "type": "text", "default": "Years of Impact" },
+      "about_mission_heading": { "type": "text", "default": "Bridging the Educational Divide" },
+      "about_mission_text": { "type": "text", "long": true, "default": "Established in 2021 by Prasanna Karthik S, Sankalp consists of a team of skilled and committed academic & non-academic professionals that strives for the betterment of students to help them achieve their academic goals." },
+      "about_check1_title": { "type": "text", "default": "Education to all" },
+      "about_check1_desc": { "type": "text", "default": "Quality education accessible to every student" },
+      "about_check2_title": { "type": "text", "default": "Online Classes" },
+      "about_check2_desc": { "type": "text", "default": "Comprehensive digital learning for 8th, 9th & 10th" },
+      "about_check3_title": { "type": "text", "default": "Proven Results" },
+      "about_check3_desc": { "type": "text", "default": "6,00,000+ students across Karnataka" },
+      "about_check4_title": { "type": "text", "default": "Govt School Focus" },
+      "about_check4_desc": { "type": "text", "default": "All top rankers from government schools" },
+      "footer_about_text": { "type": "text", "long": true, "default": "Established in 2021, Sankalp is India's affordable online education coaching institute focused on quality learning." },
+      "footer_instagram_url": { "type": "text", "default": "https://instagram.com/" },
+      "footer_email": { "type": "text", "default": "sankalplearningceo@gmail.com" },
+      "footer_address": { "type": "text", "default": "Bengaluru, Karnataka, India" },
+      "footer_phone": { "type": "text", "default": "+91 8867548202" },
+      "footer_hours_weekday": { "type": "text", "default": "10am - 6pm" },
+      "footer_hours_weekend": { "type": "text", "default": "Closed" }
+    }
+  }
+}

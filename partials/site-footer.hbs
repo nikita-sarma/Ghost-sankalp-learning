@@ -1,0 +1,63 @@
+<div class="footer-follow-wrap">
+    <div class="footer-follow">
+        <span>Follow Us</span>
+        <div class="footer-social-icons">
+            {{#if @site.facebook}}
+                <a href="https://facebook.com/{{@site.facebook}}" target="_blank" rel="noopener" class="footer-social-icon icon-facebook"></a>
+            {{/if}}
+            {{#if @site.twitter}}
+                <a href="https://twitter.com/{{@site.twitter}}" target="_blank" rel="noopener" class="footer-social-icon icon-twitter"></a>
+            {{/if}}
+            {{#if @custom.footer_instagram_url}}
+                <a href="{{@custom.footer_instagram_url}}" target="_blank" rel="noopener" class="footer-social-icon icon-instagram"></a>
+            {{/if}}
+            {{#if @custom.footer_email}}
+                <a href="mailto:{{@custom.footer_email}}" class="footer-social-icon icon-mail"></a>
+            {{/if}}
+        </div>
+    </div>
+</div>
+
+<footer class="site-footer-main">
+    <div class="site-footer-columns">
+        <div class="footer-col">
+            <h4>About {{@site.title}}</h4>
+            <p>{{@custom.footer_about_text}}</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>Contact Us</h4>
+            <ul class="footer-contact-list">
+                {{#if @custom.footer_address}}
+                    <li><span class="footer-icon icon-pin"></span>{{@custom.footer_address}}</li>
+                {{/if}}
+                {{#if @custom.footer_phone}}
+                    <li><span class="footer-icon icon-phone"></span>{{@custom.footer_phone}}</li>
+                {{/if}}
+                {{#if @custom.footer_email}}
+                    <li><span class="footer-icon icon-mail-small"></span>{{@custom.footer_email}}</li>
+                {{/if}}
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul class="footer-links-list">
+                {{navigation type="secondary"}}
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>Support Hours</h4>
+            <p>We are available during working hours.</p>
+            <div class="footer-hours-row">
+                <span>Mon - Sat</span>
+                <span>{{@custom.footer_hours_weekday}}</span>
+            </div>
+            <div class="footer-hours-row">
+                <span>Sunday</span>
+                <span>{{@custom.footer_hours_weekend}}</span>
+            </div>
+        </div>
+    </div>
+</footer>

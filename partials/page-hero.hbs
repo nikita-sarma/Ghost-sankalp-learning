@@ -1,0 +1,18 @@
+<section class="page-hero">
+    <div class="page-hero-inner">
+        <span class="page-hero-badge">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M4 4C4 4 7 3 12 5C17 3 20 4 20 4V18C20 18 17 17 12 19C7 17 4 18 4 18V4Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                <path d="M12 5V19" stroke="currentColor" stroke-width="1.8"/>
+            </svg>
+            {{#if badge}}{{badge}}{{else}}{{title}}{{/if}}
+        </span>
+        <h1 class="page-hero-title" data-split-title>{{title}}</h1>
+        {{#if custom_excerpt}}
+            <p class="page-hero-subtitle">{{custom_excerpt}}</p>
+        {{/if}}
+    </div>
+    <div class="page-hero-wave">
+        <svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path d="M0,40 C360,90 1080,0 1440,40 L1440,80 L0,80 Z" fill="#ffffff"/></svg>
+    </div>
+</section>

@@ -1,0 +1,19 @@
+<header class="site-header">
+    <div class="site-header-inner">
+        <a class="site-logo" href="{{@site.url}}">
+            {{#if @site.logo}}
+                <img src="{{@site.logo}}" alt="{{@site.title}}">
+            {{else}}
+                <span>{{@site.title}}</span>
+            {{/if}}
+        </a>
+
+        <nav class="site-nav">
+            <ul>
+                {{navigation}}
+            </ul>
+        </nav>
+
+        <a class="btn-call-us" href="tel:+91XXXXXXXXXX">Call Us</a>
+    </div>
+</header>

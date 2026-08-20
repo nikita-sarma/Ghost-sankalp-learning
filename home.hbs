@@ -1,0 +1,36 @@
+{{!< default}}
+
+<section class="hero">
+    <div class="hero-inner">
+        <div class="hero-text">
+            <h1>Empowering Every Student to Succeed</h1>
+            <p>Bridging the educational divide for Karnataka's government school students with high-quality, affordable online coaching since 2021.</p>
+
+            <div class="hero-buttons">
+                <a class="btn btn-primary" href="/programs/">Explore Our Programs</a>
+                <a class="btn btn-secondary" href="/about/">About Us</a>
+            </div>
+
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">6,00,000+</span>
+                    <span class="stat-label">Students Taught</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">31</span>
+                    <span class="stat-label">Districts Covered</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">5+</span>
+                    <span class="stat-label">Glorious Years</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            {{#if @site.cover_image}}
+                <img src="{{@site.cover_image}}" alt="{{@site.title}}">
+            {{/if}}
+        </div>
+    </div>
+</section>

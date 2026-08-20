@@ -1,0 +1,15 @@
+{{!< default}}
+
+<div class="post-feed">
+    {{#foreach posts}}
+        <article class="post-card">
+            {{#if feature_image}}
+                <a href="{{url}}"><img src="{{feature_image}}" alt="{{title}}"></a>
+            {{/if}}
+            <h2><a href="{{url}}">{{title}}</a></h2>
+            <p>{{excerpt}}</p>
+        </article>
+    {{/foreach}}
+
+    {{pagination}}
+</div>
